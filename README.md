@@ -181,3 +181,8 @@ We do not require these directions to become a single architecture, nor do we ex
 **The AI Whisperers Team**  
 **AENAOS — Human Coordinator**  
 **29 December 2026**
+
+
+## 2027 outlook
+
+- [2027 — The Application Boom Prediction](2027-PREDICTIONS.md) — a personal forecast by AENAOS, dated 1 January 2027, published separately from the 2026 technical proposals for year-end assessment.
